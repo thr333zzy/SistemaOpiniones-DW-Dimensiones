@@ -1,0 +1,20 @@
+nombre,email,telefono,fecha_registro
+Maria Fernandez,maria.fernandez@gmail.com,8091234567,2025-01-15
+Carlos Perez,carlos.perez@hotmail.com,8092345678,2025-01-20
+Ana Gomez,ana.gomez@yahoo.com,8093456789,2025-02-01
+Luis Rodriguez,luis.rodriguez@gmail.com,8094567890,2025-02-10
+Sofia Martinez,sofia.martinez@gmail.com,8095678901,2025-02-15
+Jorge Ramirez,jorge.ramirez@outlook.com,8096789012,2025-03-01
+Valentina Cruz,valentina.cruz@gmail.com,8097890123,2025-03-05
+Diego Santana,diego.santana@gmail.com,,2025-03-10
+Camila Reyes,camila.reyes@hotmail.com,8098901234,2025-03-15
+Andres Diaz,andres.diaz@gmail.com,8099012345,2025-03-20
+Isabella Nunez,isabella.nunez@yahoo.com,8090123456,2025-04-01
+Mateo Castillo,mateo.castillo@gmail.com,8091122334,2025-04-05
+Paula Herrera,paula.herrera@gmail.com,8092233445,2025-04-10
+Ricardo Vargas,ricardo.vargas@hotmail.com,8093344556,2025-04-15
+Gabriela Morales,gabriela.morales@gmail.com,8094455667,2025-04-20
+Carlos Perez,carlos.perez@hotmail.com,8092345678,2025-01-20
+,pedro.sinnombre@gmail.com,8095566778,2025-05-01
+Elena Torres,correo-invalido,8096677889,2025-05-05
+Fabian Ortiz,fabian.ortiz@gmail.com,8097788990,fecha-mala

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SistemaOpinionesETL.Loader/SistemaOpinionesETL.Loader.csproj" />
+  <Project Path="SistemaOpinionesETL.DW/SistemaOpinionesETL.DW.csproj" />
+</Solution>

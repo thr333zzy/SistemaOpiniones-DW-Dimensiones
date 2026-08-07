@@ -1,0 +1,8 @@
+# Compilados .NET
+bin/
+obj/
+.vs/
+*.user
+
+# Copia duplicada local del proyecto (no forma parte de la entrega)
+/SistemaOpinionesETL/

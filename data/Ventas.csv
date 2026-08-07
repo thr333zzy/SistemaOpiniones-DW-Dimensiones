@@ -1,0 +1,21 @@
+cliente_email,producto,fecha_venta,cantidad,monto_total
+maria.fernandez@gmail.com,Tenis Runner Pro,2025-04-01,1,2499.00
+carlos.perez@hotmail.com,Audifonos Bluetooth X200,2025-04-02,2,2598.00
+ana.gomez@yahoo.com,Smartwatch FitTrack 2,2025-04-03,1,3499.00
+luis.rodriguez@gmail.com,Mochila Urbana 20L,2025-04-04,1,899.00
+sofia.martinez@gmail.com,Chamarra Impermeable Trail,2025-04-05,1,2199.00
+jorge.ramirez@outlook.com,Termo Acero 1L,2025-04-06,3,1497.00
+valentina.cruz@gmail.com,Zapatillas Urban Flex,2025-04-07,1,1899.00
+diego.santana@gmail.com,Gorra Deportiva Classic,2025-04-08,2,698.00
+camila.reyes@hotmail.com,Botella Deportiva 750ml,2025-04-09,4,1196.00
+andres.diaz@gmail.com,Guantes Running Pro,2025-04-10,1,399.00
+isabella.nunez@yahoo.com,Lentes de Sol UV400,2025-04-11,1,799.00
+mateo.castillo@gmail.com,Banda Elastica Fitness,2025-04-12,2,498.00
+paula.herrera@gmail.com,Tenis Runner Pro,2025-04-13,1,2499.00
+ricardo.vargas@hotmail.com,Audifonos Bluetooth X200,2025-04-14,1,1299.00
+gabriela.morales@gmail.com,Smartwatch FitTrack 2,2025-04-15,1,3499.00
+maria.fernandez@gmail.com,Tenis Runner Pro,2025-04-01,1,2499.00
+carlos.perez@hotmail.com,Producto Inexistente,2025-04-16,1,999.00
+ana.gomez@yahoo.com,Smartwatch FitTrack 2,2025-04-17,0,0.00
+cliente.inexistente@gmail.com,Mochila Urbana 20L,2025-04-18,1,899.00
+sofia.martinez@gmail.com,Chamarra Impermeable Trail,2025-04-19,abc,2199.00
